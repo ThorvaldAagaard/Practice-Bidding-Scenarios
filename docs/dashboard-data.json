@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-07T12:00:06Z",
+  "generatedAt": "2026-12-17T12:00:06Z",
   "summary": {
-    "totalScenarios": 351,
-    "scenariosWorked": 351,
-    "totalFileEdits": 44102,
+    "totalScenarios": 353,
+    "scenariosWorked": 353,
+    "totalFileEdits": 44289,
     "totalPipelineRuns": 2731,
-    "totalSessionHours": 6513,
-    "totalCommits": 7435
+    "totalSessionHours": 6485,
+    "totalCommits": 7465
   },
   "charts": {
     "labels": [
@@ -41,7 +41,7 @@
       "Dec 26"
     ],
     "fileEdits": [
-      109,
+      63,
       767,
       12932,
       7709,
@@ -69,7 +69,7 @@
       48,
       474,
       5470,
-      90
+      323
     ],
     "pipelineRuns": [
       0,
@@ -103,7 +103,7 @@
       0
     ],
     "commits": [
-      33,
+      23,
       175,
       297,
       490,
@@ -131,10 +131,10 @@
       178,
       97,
       105,
-      18
+      58
     ],
     "sessionHours": [
-      29,
+      17,
       141,
       204,
       206,
@@ -162,11 +162,11 @@
       342,
       186,
       76,
-      48
+      32
     ],
     "scenariosWorked": [
-      5,
-      15,
+      4,
+      14,
       175,
       191,
       202,
@@ -193,65 +193,10 @@
       350,
       350,
       351,
-      351
+      353
     ]
   },
   "recentActivity": [
-    {
-      "timestamp": "2026-09-27T15:40:12.788Z",
-      "type": "pipeline_run",
-      "details": {
-        "scenario": "1m-3N",
-        "operation": "bbo-demo"
-      }
-    },
-    {
-      "timestamp": "2026-09-27T15:45:46.056Z",
-      "type": "pipeline_run",
-      "details": {
-        "scenario": "1N_5M_and_6m",
-        "operation": "bbo-demo"
-      }
-    },
-    {
-      "timestamp": "2026-09-27T15:46:49.354Z",
-      "type": "pipeline_run",
-      "details": {
-        "scenario": "1N_5M_and_6m",
-        "operation": "bbo-demo"
-      }
-    },
-    {
-      "timestamp": "2026-10-01T13:41:44.389Z",
-      "type": "session_end",
-      "details": {
-        "durationMinutes": 6777
-      }
-    },
-    {
-      "timestamp": "2026-10-01T13:47:33.977Z",
-      "type": "session_start",
-      "details": {}
-    },
-    {
-      "timestamp": "2026-10-03T19:25:12.016Z",
-      "type": "session_end",
-      "details": {
-        "durationMinutes": 3218
-      }
-    },
-    {
-      "timestamp": "2026-10-07T20:31:49.185Z",
-      "type": "session_start",
-      "details": {}
-    },
-    {
-      "timestamp": "2026-10-08T14:38:35.731Z",
-      "type": "session_end",
-      "details": {
-        "durationMinutes": 1087
-      }
-    },
     {
       "timestamp": "2026-10-19T17:11:23.664Z",
       "type": "session_start",
@@ -323,57 +268,105 @@
       "details": {
         "durationMinutes": 9
       }
+    },
+    {
+      "timestamp": "2026-12-07T14:26:45.973Z",
+      "type": "session_start",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-07T14:27:43.177Z",
+      "type": "session_end",
+      "details": {
+        "durationMinutes": 1
+      }
+    },
+    {
+      "timestamp": "2026-12-07T14:27:52.736Z",
+      "type": "session_start",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-07T14:28:26.595Z",
+      "type": "session_end",
+      "details": {
+        "durationMinutes": 1
+      }
+    },
+    {
+      "timestamp": "2026-12-07T14:28:37.241Z",
+      "type": "session_start",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-07T14:29:22.204Z",
+      "type": "session_end",
+      "details": {
+        "durationMinutes": 1
+      }
+    },
+    {
+      "timestamp": "2026-12-07T14:29:31.554Z",
+      "type": "session_start",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-08T23:16:18.728Z",
+      "type": "session_end",
+      "details": {
+        "durationMinutes": 1967
+      }
     }
   ],
   "recentCommits": [
     {
-      "hash": "1e921904",
-      "date": "2026-12-06 18:02:31 -0600",
+      "hash": "7f4b6af4",
+      "date": "2026-12-16 18:02:11 -0600",
       "message": "Daily dashboard update"
     },
     {
-      "hash": "060060a2",
-      "date": "2026-12-06 12:40:09 -0600",
+      "hash": "654db5a2",
+      "date": "2026-12-16 12:02:08 -0600",
       "message": "Daily dashboard update"
     },
     {
-      "hash": "a6cb7d8c",
-      "date": "2026-12-06 06:02:31 -0600",
+      "hash": "ac43839a",
+      "date": "2026-12-16 06:05:36 -0600",
       "message": "Daily dashboard update"
     },
     {
-      "hash": "3ed10bb7",
-      "date": "2026-12-05 18:02:32 -0600",
+      "hash": "82411a58",
+      "date": "2026-12-15 18:02:09 -0600",
       "message": "Daily dashboard update"
     },
     {
-      "hash": "8cf3abbf",
-      "date": "2026-12-05 12:02:32 -0600",
+      "hash": "674a5e6b",
+      "date": "2026-12-15 12:21:32 -0600",
       "message": "Daily dashboard update"
     },
     {
-      "hash": "c013cd72",
-      "date": "2026-12-05 06:02:30 -0600",
+      "hash": "c05a6838",
+      "date": "2026-12-15 06:06:08 -0600",
       "message": "Daily dashboard update"
     },
     {
-      "hash": "050f8c9a",
-      "date": "2026-12-04 18:03:57 -0600",
+      "hash": "9188e15a",
+      "date": "2026-12-14 18:02:13 -0600",
       "message": "Daily dashboard update"
     },
     {
-      "hash": "12a04caa",
-      "date": "2026-12-04 12:02:34 -0600",
+      "hash": "a93868bd",
+      "date": "2026-12-14 12:10:31 -0600",
       "message": "Daily dashboard update"
     },
     {
-      "hash": "785a2f57",
-      "date": "2026-12-04 06:02:30 -0600",
+      "hash": "b03729ad",
+      "date": "2026-12-14 06:02:08 -0600",
       "message": "Daily dashboard update"
     },
     {
-      "hash": "89d4ca21",
-      "date": "2026-12-03 18:03:58 -0600",
+      "hash": "9b815e13",
+      "date": "2026-12-13 18:02:07 -0600",
       "message": "Daily dashboard update"
     }
   ]
